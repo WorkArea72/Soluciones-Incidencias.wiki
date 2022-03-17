@@ -1,0 +1,3 @@
+"wp-content/themes/Divi/includes/builder/module/woocommerce/Shop.php. Mensaje de error: Cannot declare class ET_Builder_Module_Shop, because the name is already in use" Alguna idea de como puedo solucionarlo??
+
+SOLUCIÓN: desde FTP elimino tema hijo. Renombro carpeta Plugins. Creo una nueva carpeta Plugins, instalo Woo y paso los plugins que necesito para mis pruebas desde la carpeta plugins antigua a la nueva. 
